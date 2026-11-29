@@ -61,14 +61,15 @@ Unlike traditional system tools, Vortex features a **cutting-edge, dark-themed d
 ```bash
 
    python main.py
-   ```
+```
 (Note: Run as Administrator for full optimization capabilities!)
 
 
 ---
 
-##Developer:
+## DEVELPOLER
+
 **Aryan Altafi**
 
-Software Engineer & Gaming Enthusiast
+**Software Engineer & Gaming Enthusiast**
 

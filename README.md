@@ -50,24 +50,25 @@ Unlike traditional system tools, Vortex features a **cutting-edge, dark-themed d
 ```bash
    git clone https://github.com/ariyanaltafi-collab/Vortex-Gaming-Suite.git
    cd Vortex-Gaming-Suite
-   
+   ```
 
-2.Install dependencies:
-
+2.**Install dependencies:**
+```bash
    pip install -r requirements.txt
+```
 
-
-3.Run the engine:
+3.**Run the engine:**
+```bash
 
    python main.py
-   
+   ```
 (Note: Run as Administrator for full optimization capabilities!)
 
 
 
 
-#Developer
-Aryan Altafi
+##Developer:
+**Aryan Altafi**
 
 Software Engineer & Gaming Enthusiast
 

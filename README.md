@@ -65,7 +65,7 @@ Unlike traditional system tools, Vortex features a **cutting-edge, dark-themed d
 (Note: Run as Administrator for full optimization capabilities!)
 
 
-
+---
 
 ##Developer:
 **Aryan Altafi**
